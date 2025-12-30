@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Scoops Ice Cream Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cart-icon" onclick="toggleCart()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <div class="cart-count" id="cartCount">0</div>
+    </div>
+
+    <div class="container" id="productsPage">
+        <div class="header">
+            <h1>🍦 Sweet Scoops Ice Cream Shop 🍦</h1>
+            <p>Delicious flavors await you!</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>=
+    </div>
+
+    <div class="cart-page" id="cartPage">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="back-btn" onclick="toggleCart()">← Back to Shop</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
